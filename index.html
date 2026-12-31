@@ -55,15 +55,22 @@ h2 span{background:var(--ink);padding:.05em .18em 0;display:inline-block}
 .lens{position:absolute;left:4%;top:2%;width:74%;aspect-ratio:1;border-radius:50%;background:var(--cr);border:16px solid var(--ink);box-shadow:14px 16px 0 rgba(27,24,21,.35);overflow:hidden;display:flex;align-items:center;justify-content:center}
 .lens-dots{position:absolute;inset:0;background-image:radial-gradient(var(--or) 34%,transparent 36%);background-size:16px 16px;-webkit-mask:radial-gradient(circle at 70% 75%,#000 10%,transparent 62%);mask:radial-gradient(circle at 70% 75%,#000 10%,transparent 62%)}
 .lens-txt{position:relative;text-align:center;line-height:.8}
-.lens-txt span{font-family:'Bebas Neue';font-size:clamp(120px,17vw,190px);color:var(--ink);display:block}
-.lens-txt small{font-family:'Special Elite';font-size:clamp(12px,1.5vw,16px);letter-spacing:.22em;background:var(--ink);color:var(--org);padding:4px 10px;display:inline-block;margin-top:10px}
+.lens-txt small{font-family:'Special Elite';font-size:clamp(12px,1.5vw,16px);letter-spacing:.22em;background:var(--ink);color:var(--org);padding:4px 10px;display:inline-block;margin-top:22px}
 .glint{position:absolute;left:14%;top:12%;width:26%;height:12%;border-radius:50%;background:rgba(255,255,255,.75);transform:rotate(-35deg)}
 .handle{position:absolute;left:66%;top:66%;width:16%;height:40%;background:var(--ink);border-radius:14px;transform:rotate(-45deg);transform-origin:top center;box-shadow:inset -10px 0 0 var(--ord)}
 .stk{position:absolute;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);z-index:3}
 .s1{right:-2%;top:6%;font-family:'Permanent Marker';font-size:clamp(16px,2vw,22px);background:var(--org);padding:6px 14px;transform:rotate(6deg)}
-.s2{left:-2%;bottom:14%;font-family:'Special Elite';font-size:clamp(13px,1.6vw,17px);letter-spacing:.14em;background:var(--cr);padding:6px 12px;transform:rotate(-5deg)}
+.s2{left:6%;bottom:6%;font-family:'Special Elite';font-size:clamp(13px,1.6vw,17px);letter-spacing:.14em;background:var(--cr);padding:6px 12px;transform:rotate(-5deg)}
 .s3{right:4%;bottom:2%;width:22%;aspect-ratio:1;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;border-color:var(--cr);box-shadow:5px 5px 0 rgba(27,24,21,.35)}
 .s3 img{width:66%}
+.va{width:78%;display:block;margin:0 auto;filter:drop-shadow(4px 5px 0 rgba(180,87,15,.45))}
+.lens-txt{width:100%;line-height:1}
+.flora{position:absolute;z-index:4;filter:drop-shadow(4px 5px 0 rgba(27,24,21,.35))}
+.f1{width:28%;left:-8%;top:-4%;transform:rotate(-12deg)}
+.f2{width:36%;left:-14%;bottom:26%;transform:rotate(-6deg) scaleX(-1)}
+.ridges{position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;z-index:0;pointer-events:none}
+.hero .grid{z-index:1}
+.hero{padding-bottom:150px}
 /* sections */
 section{padding:84px 0;border-bottom:4px solid var(--ink);position:relative}
 section.cream{background:var(--cr)} section.cream h2{color:var(--ink)} section.cream h2 span{color:var(--cr)}
@@ -92,7 +99,7 @@ section.ink{background:var(--ink);color:var(--cr)} section.ink h2 span{backgroun
 .num b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:clamp(56px,7vw,86px);line-height:.9;color:var(--org)}
 .num span{font-family:'Special Elite';font-size:15px;letter-spacing:.08em}
 /* involve */
-.links{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
 .links a{display:block;text-decoration:none;background:#fff;border:3px solid var(--ink);padding:22px;box-shadow:6px 6px 0 var(--ink);transition:transform .15s}
 .links a:hover{transform:translate(-3px,-3px)}
 .links h3{font-family:'Bebas Neue';font-size:32px;line-height:.95}
@@ -116,7 +123,7 @@ footer .mk{color:var(--org);font-size:22px}
  <nav><a href="#about">About</a><a href="#programs">Programs</a><a href="#founders">Founders</a><a href="#involved">Get involved</a></nav>
 </div></header>
 
-<div class="hero"><div class="dots"></div><div class="wrap grid">
+<div class="hero"><div class="dots"></div><svg class="ridges" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L90 70 L170 105 L260 50 L360 100 L450 60 L560 110 L660 45 L760 95 L860 55 L960 105 L1060 40 L1170 95 L1270 60 L1360 100 L1440 70 L1440 200 L0 200Z" fill="#B4570F" opacity=".55"/><path d="M0 150 L120 105 L220 140 L330 95 L450 145 L560 100 L680 150 L790 110 L900 150 L1020 100 L1130 145 L1250 105 L1350 140 L1440 115 L1440 200 L0 200Z" fill="#1b1815" opacity=".85"/></svg><div class="wrap grid">
  <div>
   <span class="tag">OUR FIRST U.S. BRANCH · EST. DEC 2026</span>
   <h1>Project Q2<br><span class="k">Virginia</span></h1>
@@ -124,11 +131,13 @@ footer .mk{color:var(--org);font-size:22px}
   <a class="btn" href="#involved">Get involved →</a><a class="btn alt" href="https://www.instagram.com/projectq2virginia/" target="_blank" rel="noopener">@projectq2virginia</a>
  </div>
  <div class="emblem" aria-hidden="true">
-  <div class="lens"><div class="lens-dots"></div><div class="lens-txt"><span>VA</span><small>BRANCH Nº 01</small></div><div class="glint"></div></div>
+  <div class="lens"><div class="lens-dots"></div><div class="lens-txt"><svg class="va" viewBox="0 0 688 310" xmlns="http://www.w3.org/2000/svg"><path d="M9.5 295.0 L63.3 260.0 L94.9 240.0 L118.7 225.0 L144.8 201.0 L167.7 235.0 L205.7 230.0 L233.4 217.0 L276.9 205.0 L276.9 187.0 L304.6 155.0 L328.4 110.0 L356.1 113.0 L375.8 80.0 L391.7 69.0 L427.3 38.0 L456.5 12.0 L478.7 23.0 L498.5 45.0 L518.3 58.0 L534.1 70.0 L534.1 85.0 L518.3 100.0 L538.0 120.0 L569.7 140.0 L597.4 165.0 L585.5 195.0 L593.4 225.0 L585.5 250.0 L617.2 263.0 L627.4 300.0 L545.9 300.0 L419.3 301.0 L300.7 301.0 L167.7 296.0Z M627.4 152.0 L677.3 152.0 L652.8 195.0 L625.1 243.0 L617.2 225.0 L629.0 195.0Z" fill="#1b1815"/><circle cx="503" cy="201" r="16" fill="#F2AE55" stroke="#F6EBDA" stroke-width="5"/></svg><small>BRANCH Nº 01</small></div><div class="glint"></div></div>
   <div class="handle"></div>
   <div class="stk s1">first U.S. branch!</div>
   <div class="stk s2">VIRGINIA · USA</div>
   <div class="stk s3"><img src="assets/qx-shield-laurel.png" alt=""></div>
+  <div class="flora f1" title="Dogwood, Virginia's state flower"><svg viewBox="0 0 100 100"><g fill="#F6EBDA" stroke="#1b1815" stroke-width="3.5"><path d="M50 48 C38 30 38 12 50 6 C62 12 62 30 50 48Z M44 8 L50 14 L56 8"/><path d="M52 50 C70 38 88 38 94 50 C88 62 70 62 52 50Z M92 44 L86 50 L92 56"/><path d="M50 52 C62 70 62 88 50 94 C38 88 38 70 50 52Z M56 92 L50 86 L44 92"/><path d="M48 50 C30 62 12 62 6 50 C12 38 30 38 48 50Z M8 56 L14 50 L8 44"/></g><circle cx="50" cy="50" r="9" fill="#D9822B" stroke="#1b1815" stroke-width="3"/><g fill="#1b1815"><circle cx="47" cy="47" r="1.8"/><circle cx="53" cy="47" r="1.8"/><circle cx="50" cy="53" r="1.8"/></g></svg></div>
+  <div class="flora f2" title="Cardinal, Virginia's state bird"><svg viewBox="0 0 120 100"><path d="M30 34 L22 14 L38 26 C46 20 58 20 64 28 C74 30 82 38 86 50 L114 60 L106 66 L116 74 L84 68 C76 80 58 86 44 80 C32 74 26 60 28 48 L14 46 L28 40Z" fill="#C2410C" stroke="#1b1815" stroke-width="3.5" stroke-linejoin="round"/><path d="M28 40 L14 46 L28 48 C30 44 31 42 30 40Z" fill="#F2AE55" stroke="#1b1815" stroke-width="3" stroke-linejoin="round"/><path d="M30 38 C34 46 44 48 48 40 C44 34 36 32 30 38Z" fill="#1b1815"/><circle cx="38" cy="36" r="2.6" fill="#F6EBDA"/><path d="M52 52 C62 50 74 56 78 66" fill="none" stroke="#1b1815" stroke-width="3" stroke-linecap="round"/><path d="M50 80 L46 92 M58 80 L58 92" stroke="#1b1815" stroke-width="3.5" stroke-linecap="round"/></svg></div>
  </div>
 </div></div>
 
