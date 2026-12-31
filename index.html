@@ -50,6 +50,20 @@ h2 span{background:var(--ink);padding:.05em .18em 0;display:inline-block}
 .poster img{width:100%;display:block;border:8px solid #fff;box-shadow:12px 14px 0 rgba(27,24,21,.35)}
 .tape{position:absolute;width:110px;height:32px;background:rgba(246,235,218,.85);top:-14px;z-index:2;clip-path:polygon(0 8%,6% 0,12% 10%,18% 0,24% 8%,30% 0,70% 0,76% 9%,82% 0,88% 10%,94% 0,100% 8%,100% 92%,94% 100%,88% 90%,82% 100%,76% 92%,70% 100%,30% 100%,24% 91%,18% 100%,12% 90%,6% 100%,0 92%)}
 .tape.l{left:-26px;transform:rotate(-30deg)} .tape.r{right:-26px;transform:rotate(30deg)}
+/* emblem */
+.emblem{position:relative;width:100%;max-width:460px;aspect-ratio:1;margin:0 auto}
+.lens{position:absolute;left:4%;top:2%;width:74%;aspect-ratio:1;border-radius:50%;background:var(--cr);border:16px solid var(--ink);box-shadow:14px 16px 0 rgba(27,24,21,.35);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.lens-dots{position:absolute;inset:0;background-image:radial-gradient(var(--or) 34%,transparent 36%);background-size:16px 16px;-webkit-mask:radial-gradient(circle at 70% 75%,#000 10%,transparent 62%);mask:radial-gradient(circle at 70% 75%,#000 10%,transparent 62%)}
+.lens-txt{position:relative;text-align:center;line-height:.8}
+.lens-txt span{font-family:'Bebas Neue';font-size:clamp(120px,17vw,190px);color:var(--ink);display:block}
+.lens-txt small{font-family:'Special Elite';font-size:clamp(12px,1.5vw,16px);letter-spacing:.22em;background:var(--ink);color:var(--org);padding:4px 10px;display:inline-block;margin-top:10px}
+.glint{position:absolute;left:14%;top:12%;width:26%;height:12%;border-radius:50%;background:rgba(255,255,255,.75);transform:rotate(-35deg)}
+.handle{position:absolute;left:66%;top:66%;width:16%;height:40%;background:var(--ink);border-radius:14px;transform:rotate(-45deg);transform-origin:top center;box-shadow:inset -10px 0 0 var(--ord)}
+.stk{position:absolute;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);z-index:3}
+.s1{right:-2%;top:6%;font-family:'Permanent Marker';font-size:clamp(16px,2vw,22px);background:var(--org);padding:6px 14px;transform:rotate(6deg)}
+.s2{left:-2%;bottom:14%;font-family:'Special Elite';font-size:clamp(13px,1.6vw,17px);letter-spacing:.14em;background:var(--cr);padding:6px 12px;transform:rotate(-5deg)}
+.s3{right:4%;bottom:2%;width:22%;aspect-ratio:1;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;border-color:var(--cr);box-shadow:5px 5px 0 rgba(27,24,21,.35)}
+.s3 img{width:66%}
 /* sections */
 section{padding:84px 0;border-bottom:4px solid var(--ink);position:relative}
 section.cream{background:var(--cr)} section.cream h2{color:var(--ink)} section.cream h2 span{color:var(--cr)}
@@ -109,7 +123,13 @@ footer .mk{color:var(--org);font-size:22px}
   <p class="lede">Bringing Project Q2’s research education, mentorship and <b>Learn to Doubt</b> mindset to students across Virginia, United States.</p>
   <a class="btn" href="#involved">Get involved →</a><a class="btn alt" href="https://www.instagram.com/projectq2virginia/" target="_blank" rel="noopener">@projectq2virginia</a>
  </div>
- <div class="poster"><div class="tape l"></div><div class="tape r"></div><img src="assets/virginia_post.png" alt="Project Q2 new branch announcement: Virginia, United States, founded by Andrew Du and Jonathan Choi"></div>
+ <div class="emblem" aria-hidden="true">
+  <div class="lens"><div class="lens-dots"></div><div class="lens-txt"><span>VA</span><small>BRANCH Nº 01</small></div><div class="glint"></div></div>
+  <div class="handle"></div>
+  <div class="stk s1">first U.S. branch!</div>
+  <div class="stk s2">VIRGINIA · USA</div>
+  <div class="stk s3"><img src="assets/qx-shield-laurel.png" alt=""></div>
+ </div>
 </div></div>
 
 <section class="cream" id="about"><div class="wrap two">
