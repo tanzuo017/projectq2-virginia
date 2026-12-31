@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Q2 Virginia · Learn to Doubt</title>
+<meta name="description" content="Project Q2 Virginia is the first U.S. branch of Project Q2, a global student organization expanding access to research education. Founded by Andrew Du and Jonathan Choi.">
+<meta property="og:title" content="Project Q2 Virginia">
+<meta property="og:description" content="The first U.S. branch of Project Q2. Learn to doubt.">
+<meta property="og:image" content="https://virginia.projectq2.com/assets/virginia_post.png">
+<link rel="icon" href="assets/qx-shield-laurel.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;600&family=Special+Elite&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1815;--cr:#F6EBDA;--cr2:#EFE0C8;--or:#D9822B;--ord:#B4570F;--org:#F2AE55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:hidden}
+.grid>*,.two>*,.progs>*,.founders>*,.nums>*,.links>*{min-width:0}
+body{font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--or);line-height:1.55;font-size:18px}
+body::after{content:"";position:fixed;inset:0;background:url(assets/grain.png);background-size:256px;opacity:.5;mix-blend-mode:multiply;pointer-events:none;z-index:100}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+/* header strip */
+header{background:var(--cr);border-bottom:4px solid var(--ink);position:sticky;top:0;z-index:50}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{height:28px;display:block}
+header nav{display:flex;gap:26px;font-size:16px;letter-spacing:.06em}
+header nav a{text-decoration:none;text-transform:uppercase}
+header nav a:hover{color:var(--ord)}
+.badge{font-family:'Special Elite';font-size:13px;letter-spacing:.16em;background:var(--ink);color:var(--org);padding:3px 8px;margin-left:10px}
+/* type */
+.bebas{font-family:'Bebas Neue';line-height:.9;letter-spacing:.01em}
+.k{display:inline-block;background:var(--ink);color:var(--cr);padding:.06em .18em 0}
+.tag{display:inline-block;font-family:'Special Elite';font-size:15px;letter-spacing:.14em;background:var(--cr);border:2px solid var(--ink);padding:5px 12px;transform:rotate(-1.5deg)}
+.mk{font-family:'Permanent Marker'}
+h2{font-family:'Bebas Neue';font-size:clamp(48px,7vw,84px);line-height:.92;margin-bottom:22px;color:var(--cr)}
+h2 span{background:var(--ink);padding:.05em .18em 0;display:inline-block}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:80px 0 90px;border-bottom:4px solid var(--ink)}
+.dots{position:absolute;right:-60px;top:-40px;width:620px;height:620px;background-image:radial-gradient(var(--ord) 30%,transparent 32%);background-size:18px 18px;border-radius:50%;opacity:.55;-webkit-mask:radial-gradient(circle,#000 40%,transparent 70%);mask:radial-gradient(circle,#000 40%,transparent 70%)}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-family:'Bebas Neue';font-size:clamp(76px,12vw,168px);line-height:.84;color:var(--cr);margin:18px 0 22px}
+.hero h1 .k{color:var(--org)}
+.hero p.lede{font-size:21px;max-width:520px;margin-bottom:28px}
+.btn{display:inline-block;font-family:'Bebas Neue';font-size:26px;letter-spacing:.04em;text-decoration:none;background:var(--ink);color:var(--cr);padding:10px 22px 6px;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--cr);transition:transform .15s}
+.btn:hover{transform:translate(-2px,-2px)}
+.btn.alt{background:var(--cr);color:var(--ink);box-shadow:5px 5px 0 var(--ink);margin-left:12px}
+.poster{position:relative;transform:rotate(2deg)}
+.poster img{width:100%;display:block;border:8px solid #fff;box-shadow:12px 14px 0 rgba(27,24,21,.35)}
+.tape{position:absolute;width:110px;height:32px;background:rgba(246,235,218,.85);top:-14px;z-index:2;clip-path:polygon(0 8%,6% 0,12% 10%,18% 0,24% 8%,30% 0,70% 0,76% 9%,82% 0,88% 10%,94% 0,100% 8%,100% 92%,94% 100%,88% 90%,82% 100%,76% 92%,70% 100%,30% 100%,24% 91%,18% 100%,12% 90%,6% 100%,0 92%)}
+.tape.l{left:-26px;transform:rotate(-30deg)} .tape.r{right:-26px;transform:rotate(30deg)}
+/* sections */
+section{padding:84px 0;border-bottom:4px solid var(--ink);position:relative}
+section.cream{background:var(--cr)} section.cream h2{color:var(--ink)} section.cream h2 span{color:var(--cr)}
+section.ink{background:var(--ink);color:var(--cr)} section.ink h2 span{background:var(--or);color:var(--ink)}
+.card{background:var(--cr);border:3px solid var(--ink);padding:24px 26px;box-shadow:7px 7px 0 var(--ink);position:relative}
+.torn{clip-path:polygon(0 1.5%,4% 0,9% 1.2%,15% 0,22% 1.6%,30% .4%,37% 1.5%,45% 0,53% 1.2%,60% 0,68% 1.6%,76% .4%,83% 1.5%,90% 0,96% 1.2%,100% 0,100% 100%,0 100%)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote{font-family:'Bebas Neue';font-size:clamp(40px,5vw,60px);line-height:.95}
+.quote b{color:var(--ord);font-weight:400}
+/* programs */
+.progs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:12px}
+.prog{background:#fff;border:3px solid var(--ink);padding:20px;box-shadow:6px 6px 0 var(--ink)}
+.prog:nth-child(even){transform:rotate(1deg)} .prog:nth-child(odd){transform:rotate(-.8deg)}
+.prog .n{font-family:'Bebas Neue';font-size:40px;color:var(--or);line-height:1}
+.prog h3{font-family:'Bebas Neue';font-size:30px;line-height:.95;margin:6px 0 8px}
+.prog p{font-size:16px}
+/* founders */
+.founders{display:grid;grid-template-columns:1fr 1fr;gap:30px;max-width:820px}
+.f{display:flex;align-items:center;gap:22px;background:var(--cr);color:var(--ink);border:3px solid var(--cr);padding:20px 24px;box-shadow:7px 7px 0 var(--or)}
+.f .av{flex:none;width:96px;height:96px;border-radius:50%;background:var(--or);border:4px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue';font-size:44px;line-height:1;padding-top:6px}
+.f h3{font-family:'Bebas Neue';font-size:40px;line-height:.9}
+.f p{font-family:'Special Elite';font-size:14px;letter-spacing:.1em;color:var(--ord)}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.num{background:var(--ink);color:var(--cr);padding:22px 24px;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--cr)}
+.num b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:clamp(56px,7vw,86px);line-height:.9;color:var(--org)}
+.num span{font-family:'Special Elite';font-size:15px;letter-spacing:.08em}
+/* involve */
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
+.links a{display:block;text-decoration:none;background:#fff;border:3px solid var(--ink);padding:22px;box-shadow:6px 6px 0 var(--ink);transition:transform .15s}
+.links a:hover{transform:translate(-3px,-3px)}
+.links h3{font-family:'Bebas Neue';font-size:32px;line-height:.95}
+.links p{font-size:16px} .links .go{font-family:'Special Elite';font-size:14px;color:var(--ord);margin-top:8px;display:block}
+footer{background:var(--ink);color:var(--cr);padding:34px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:26px}
+footer .mk{color:var(--org);font-size:22px}
+@media (max-width:860px){
+ header nav{display:none}
+ .hero .grid,.two,.founders{grid-template-columns:1fr}
+ .progs{grid-template-columns:1fr 1fr} .nums,.links{grid-template-columns:1fr}
+ .btn.alt{margin:14px 0 0}
+}
+@media (max-width:520px){.progs{grid-template-columns:1fr} body{font-size:17px} .wrap{padding:0 18px} .tag{font-size:12px} .btn{font-size:22px} .f{flex-direction:column;text-align:center} .hero{padding:50px 0 60px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a href="#" style="display:flex;align-items:center"><img src="assets/logo_dark.png" alt="Project Q2"><span class="badge">VIRGINIA</span></a>
+ <nav><a href="#about">About</a><a href="#programs">Programs</a><a href="#founders">Founders</a><a href="#involved">Get involved</a></nav>
+</div></header>
+
+<div class="hero"><div class="dots"></div><div class="wrap grid">
+ <div>
+  <span class="tag">OUR FIRST U.S. BRANCH · EST. DEC 2026</span>
+  <h1>Project Q2<br><span class="k">Virginia</span></h1>
+  <p class="lede">Bringing Project Q2’s research education, mentorship and <b>Learn to Doubt</b> mindset to students across Virginia, United States.</p>
+  <a class="btn" href="#involved">Get involved →</a><a class="btn alt" href="https://www.instagram.com/projectq2virginia/" target="_blank" rel="noopener">@projectq2virginia</a>
+ </div>
+ <div class="poster"><div class="tape l"></div><div class="tape r"></div><img src="assets/virginia_post.png" alt="Project Q2 new branch announcement: Virginia, United States, founded by Andrew Du and Jonathan Choi"></div>
+</div></div>
+
+<section class="cream" id="about"><div class="wrap two">
+ <div>
+  <h2>Learn <span>to doubt</span></h2>
+  <p style="margin-bottom:16px">At Project Q2, we believe young people should not simply learn what is known. They should learn to question it, investigate their own ideas and pursue discoveries of their own.</p>
+  <p>Project Q2 began in November 2024 as a small student initiative to democratize research in Bangladesh. It has since grown into a global organization expanding access to research opportunities for high school students. Project Q2 Virginia is the first step toward our goal of branches worldwide, bringing research education and mentorship into local communities.</p>
+ </div>
+ <div class="card torn" style="transform:rotate(1.5deg)">
+  <div class="quote">Knowledge advances when we <b>dare to question</b> what we know.</div>
+  <p class="mk" style="margin-top:16px;color:var(--ord);font-size:20px">— the Learn to Doubt mindset</p>
+ </div>
+</div></section>
+
+<section id="programs"><div class="wrap">
+ <h2>What <span>we run</span></h2>
+ <p style="max-width:640px;margin-bottom:30px">As a Project Q2 branch, Virginia connects local students with our research programs:</p>
+ <div class="progs">
+  <div class="prog"><div class="n">01</div><h3>QX Research Fellowship</h3><p>Research training with 1-on-1 mentorship, speaker masterclasses and a curriculum from research question to final paper.</p></div>
+  <div class="prog"><div class="n">02</div><h3>72-Hour Research Hackathon</h3><p>An online intensive where high schoolers build structured research under guided constraints.</p></div>
+  <div class="prog"><div class="n">03</div><h3>Research Investigation Challenge</h3><p>A challenge to critique peer-reviewed papers and learn how evidence supports a conclusion.</p></div>
+  <div class="prog"><div class="n">04</div><h3>Workshops</h3><p>Sessions on STEM topics, the research process and paper writing.</p></div>
+ </div>
+</div></section>
+
+<section class="ink" id="founders"><div class="wrap">
+ <h2>Founded <span>by</span></h2>
+ <div class="founders">
+  <div class="f"><div class="av">AD</div><div><h3>Andrew Du</h3><p>CO-FOUNDER · PROJECT Q2 VIRGINIA</p></div></div>
+  <div class="f"><div class="av">JC</div><div><h3>Jonathan Choi</h3><p>CO-FOUNDER · PROJECT Q2 VIRGINIA</p></div></div>
+ </div>
+</div></section>
+
+<section class="cream"><div class="wrap">
+ <h2>Project Q2 <span>in 2026</span></h2>
+ <div class="nums">
+  <div class="num"><b>10,000+</b><span>people impacted</span></div>
+  <div class="num"><b>45</b><span>countries reached</span></div>
+  <div class="num"><b>2,000+</b><span>applications received</span></div>
+ </div>
+</div></section>
+
+<section id="involved"><div class="wrap">
+ <h2>Get <span>involved</span></h2>
+ <div class="links">
+  <a href="https://www.instagram.com/projectq2virginia/" target="_blank" rel="noopener"><h3>Follow the branch</h3><p>Events and updates from Project Q2 Virginia.</p><span class="go">@projectq2virginia →</span></a>
+  <a href="https://www.projectq2.com" target="_blank" rel="noopener"><h3>Join a program</h3><p>Apply to Project Q2’s fellowships, hackathons and challenges.</p><span class="go">projectq2.com →</span></a>
+  <a href="mailto:inquiries@projectq2.com?subject=Starting%20a%20Project%20Q2%20branch"><h3>Start your own branch</h3><p>Want to bring Project Q2 to your city? Reach out to learn how.</p><span class="go">inquiries@projectq2.com →</span></a>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <img src="assets/logo_light.png" alt="Project Q2">
+ <span class="mk">keep doubting.</span>
+ <span>Project Q2 Virginia · a branch of <a href="https://www.projectq2.com">Project Q2</a></span>
+</div></footer>
+</body>
+</html>
